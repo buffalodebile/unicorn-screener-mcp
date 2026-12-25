@@ -1,6 +1,7 @@
 # Unicorn Screener — Free Startup Data API & Startup MCP Server
 
 [![MCP Server](https://img.shields.io/badge/MCP-Streamable%20HTTP-ff0083)](https://unicornscreener.vc/startup-api)
+[![Unicorn Screener MCP connector](https://glama.ai/mcp/connectors/vc.unicornscreener/unicorn-screener/badges/score.svg)](https://glama.ai/mcp/connectors/vc.unicornscreener/unicorn-screener)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-black)](https://unicornscreener.vc/openapi.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
