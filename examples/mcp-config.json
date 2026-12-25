@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "unicorn-screener": {
+      "type": "http",
+      "url": "https://unicornscreener.vc/api/mcp"
+    }
+  }
+}
